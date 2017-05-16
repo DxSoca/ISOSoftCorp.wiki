@@ -4,7 +4,7 @@ Nuestra organización utiliza el modelo iterativo incremental, por lo que el des
 
 ![](https://github.com/DxSoca/ISOSoftCorp/blob/master/CALENDARIO.png?raw=true)
 
-##[Esquema de Hitos]
+## [Esquema de Hitos]
 - Día 3: 19/05/2017 - commit RAD del Hito 1
 - Día 5: 21/05/2017 - commit IT del Hito 1 (Fin del Hito)
 - Día 6: 22/05/2017 - commit RAD del Hito 2
