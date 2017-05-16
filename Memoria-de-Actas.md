@@ -8,4 +8,5 @@ Reunión del equipo para llevar a cabo los siguientes objetivos:
 * Trabajo organizado y repartido
 * Separación de hitos realizada
 * Generación de la planificación del proyecto
+
 `Conclusión total de la reunión y por tanto del acta.`
