@@ -1,11 +1,7 @@
-Esta organización es un ejercicio académico
+**Esta organización es un ejercicio académico**
 
-Hitos del proyecto:
+Nuestro proyecto consiste en diseñar un sistema de gestión de multas y expedientes de tráfico.
+Nuestro código será completamente _open source_, accesible desde nuestros repositorios.
+En las páginas de esta wiki puedes encontrar toda la información relacionada con nuestro proyecto: planificación sobre el proyecto, sobre el calendario, repartición del trabajo y actas de nuestras reuniones.
 
-1. Arrancar el radar
-2. Apertura de expediente
-3. Adquirir matrícula
-4. Apagar el radar
-5. Denunciar conductor
-6. Pagar multa
-7. Cambiar el propietario
+Gracias por su atención.
