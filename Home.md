@@ -1,0 +1,1 @@
+Esta organización es un ejercicio académico
